@@ -1,0 +1,26 @@
+group	label	showSelected1
+1	Cluster 23: 46/3686 pixels shown, logFC -4.7 to 4.2, log10(p) 0.0 to 3.1	23
+1	Cluster 48: 3/2638 pixels shown, logFC -4.6 to 3.6, log10(p) 0.0 to 3.4	48
+1	Cluster 169: 524/11393 pixels shown, logFC -5.0 to 4.2, log10(p) 0.0 to 4.8	169
+1	Cluster 207: 2444/5959 pixels shown, logFC -5.1 to 4.7, log10(p) 0.0 to 12.0	207
+1	Cluster 259: 571/2673 pixels shown, logFC -4.0 to 4.7, log10(p) 0.0 to 3.8	259
+1	Cluster 328: 127/1539 pixels shown, logFC -4.0 to 4.2, log10(p) 0.0 to 3.1	328
+1	Cluster 332: 104/104 pixels shown, logFC -3.8 to 4.4, log10(p) 0.0 to 2.3	332
+1	Cluster 397: 208/210 pixels shown, logFC -4.2 to 3.3, log10(p) 0.0 to 2.0	397
+1	Cluster 578: 40/4403 pixels shown, logFC -4.4 to 4.4, log10(p) 0.0 to 4.4	578
+1	Cluster 688: 48/55 pixels shown, logFC -2.0 to 4.4, log10(p) 0.0 to 2.3	688
+1	Cluster 999: 66/268 pixels shown, logFC -3.5 to 3.3, log10(p) 0.0 to 2.1	999
+1	Cluster 1004: 72/99 pixels shown, logFC -3.5 to 2.6, log10(p) 0.0 to 1.5	1004
+1	Cluster 1151: 87/87 pixels shown, logFC -1.3 to 2.8, log10(p) 0.0 to 1.4	1151
+1	Cluster 1208: 463/463 pixels shown, logFC -2.8 to 4.4, log10(p) 0.0 to 2.9	1208
+1	Cluster 1375: 40/43 pixels shown, logFC -1.2 to 4.7, log10(p) 0.0 to 2.9	1375
+1	Cluster 1522: 18/18 pixels shown, logFC -1.3 to 2.8, log10(p) 0.2 to 1.5	1522
+1	Cluster 1788: 33/33 pixels shown, logFC -0.1 to 2.4, log10(p) 0.0 to 1.7	1788
+1	Cluster 2011: 35/43 pixels shown, logFC -3.1 to 2.4, log10(p) 0.0 to 1.2	2011
+1	Cluster 2083: 20/20 pixels shown, logFC -1.0 to 3.9, log10(p) 0.0 to 1.8	2083
+1	Cluster 2185: 14/14 pixels shown, logFC 0.2 to 3.3, log10(p) 0.0 to 1.1	2185
+1	Cluster 2218: 37/37 pixels shown, logFC -3.8 to 0.7, log10(p) 0.0 to 1.5	2218
+1	Cluster 2411: 53/53 pixels shown, logFC -1.0 to 3.9, log10(p) 0.0 to 1.8	2411
+1	Cluster 2422: 33/33 pixels shown, logFC -1.8 to 0.2, log10(p) 0.0 to 1.4	2422
+1	Cluster 3130: 4/4 pixels shown, logFC 2.2 to 2.9, log10(p) 1.4 to 2.4	3130
+1	Cluster 3234: 3/3 pixels shown, logFC 2.8 to 3.3, log10(p) 0.8 to 1.1	3234
